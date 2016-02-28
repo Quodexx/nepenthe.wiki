@@ -1,0 +1,1 @@
+These are programs written as assignments in a beginning C++ class. I am putting them here so that people who know me can track my development as a coder. Please feel free to offer comments and feedback. Thanks.
